@@ -11,7 +11,7 @@ export function Rooms() {
 
   if (rooms.length === 0) return null;
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = (e: any) => {
     e.preventDefault();
     const phoneToUse = activeLocation?.phone1?.replace(/\D/g, '') || '';
     const text = `Hi, I am inquiring about the ${selectedRoom} room at ${activeLocation?.name}.\n\n*Name:* ${formData.name}\n*Phone:* ${formData.phone}\n*Move-in Date:* ${formData.date}\n*Message:* ${formData.message}`;
@@ -28,7 +28,7 @@ export function Rooms() {
             Our Accommodations
           </h2>
           <p className="mt-4 text-lg text-gray-600 max-w-2xl mx-auto">
-            Find the perfect room that suits your lifestyle and budget. All rooms come fully furnished.
+            Find the perfect room that suits your lifestyle and needs. All rooms come fully furnished.
           </p>
         </div>
 
@@ -119,7 +119,7 @@ export function Rooms() {
                 </div>
                 <div>
                   <label htmlFor="phone" className="block text-sm font-medium text-gray-700 mb-1">Phone Number</label>
-                  <input required type="tel" id="phone" className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:ring-2 focus:ring-blue-500 focus:border-transparent outline-none transition-all bg-gray-50 focus:bg-white" placeholder="+91 98765 43210" value={formData.phone} onChange={e => setFormData({...formData, phone: e.target.value})} />
+                  <input required type="tel" id="phone" className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:ring-2 focus:ring-blue-500 focus:border-transparent outline-none transition-all bg-gray-50 focus:bg-white" placeholder="+91 99139 22255" value={formData.phone} onChange={e => setFormData({...formData, phone: e.target.value})} />
                 </div>
                 <div>
                   <label htmlFor="date" className="block text-sm font-medium text-gray-700 mb-1">Expected Move-in Date</label>

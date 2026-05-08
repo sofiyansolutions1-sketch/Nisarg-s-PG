@@ -9,7 +9,7 @@ export function Footer() {
           <div className="space-y-4">
             <div className="flex items-center gap-2">
               <Home className="h-6 w-6 text-blue-500" />
-              <span className="font-bold text-xl text-white">Nisarg's PG</span>
+              <span className="font-bold text-xl text-white">Nisarg Homes</span>
             </div>
             <p className="text-sm leading-relaxed text-gray-400">
               Redefining co-living spaces for the modern generation. Comfort, community, and convenience all under one roof.
@@ -77,7 +77,7 @@ export function Footer() {
 
         <div className="border-t border-gray-800 mt-16 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-sm text-gray-400">
-            © {new Date().getFullYear()} Nisarg's PG. All rights reserved.
+            © {new Date().getFullYear()} Nisarg Homes. All rights reserved.
           </p>
           <p className="text-sm text-gray-400 flex items-center gap-1">
             Made with <span className="text-red-500">♥</span> for comfortable living

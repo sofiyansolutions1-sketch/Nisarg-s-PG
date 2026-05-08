@@ -59,7 +59,7 @@ export function Gallery() {
         <div className="flex flex-col sm:flex-row justify-between items-start sm:items-end mb-12 gap-6">
           <div>
             <h2 className="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
-              Life at Nisarg's PG
+              Life at Nisarg Homes
             </h2>
             <p className="mt-4 text-lg text-gray-600 max-w-2xl">
               Take a visual tour of our spaces designed for your comfort and

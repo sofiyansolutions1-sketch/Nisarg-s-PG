@@ -27,7 +27,7 @@ export function Header() {
             </div>
             <div className="flex flex-col sm:flex-row sm:items-baseline -space-y-0.5 sm:space-y-0 sm:gap-2">
               <span className="font-extrabold text-xl sm:text-2xl text-gray-900 tracking-tight whitespace-nowrap">
-                Nisarg's PG
+                Nisarg Homes
               </span>
               {activeLocation && (
                 <div className="flex items-center gap-1.5 sm:gap-2">

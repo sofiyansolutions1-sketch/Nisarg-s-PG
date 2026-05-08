@@ -41,8 +41,8 @@ export function Location() {
               <div>
                 <h3 className="text-xl font-semibold text-gray-900 mb-1">Call Us</h3>
                 <p className="text-gray-600 whitespace-pre-line">
-                  {activeLocation.phone1}{'\n'}
-                  {activeLocation.phone2}
+                  {activeLocation.phone1}
+                  {activeLocation.phone1 !== activeLocation.phone2 && `\n${activeLocation.phone2}`}
                 </p>
               </div>
             </div>
@@ -54,8 +54,7 @@ export function Location() {
               <div>
                 <h3 className="text-xl font-semibold text-gray-900 mb-1">Email Us</h3>
                 <p className="text-gray-600 whitespace-pre-line">
-                  {activeLocation.email}{'\n'}
-                  bookings@nisargspg.com
+                  {activeLocation.email}
                 </p>
               </div>
             </div>
@@ -84,7 +83,7 @@ export function Location() {
              
              <div className="z-10 bg-white/95 backdrop-blur px-8 py-6 rounded-2xl shadow-xl text-center border border-gray-100 max-w-sm mx-4">
                 <MapPin className="h-8 w-8 text-blue-600 mx-auto mb-3" />
-                <h4 className="font-bold text-gray-900 text-lg">Nisarg's PG {activeLocation.name}</h4>
+                <h4 className="font-bold text-gray-900 text-lg">Nisarg Homes {activeLocation.name}</h4>
                 <p className="text-sm text-gray-500 mt-2 line-clamp-2">{activeLocation.address}</p>
                 <button 
                   onClick={() => window.open(activeLocation.mapUrl || `https://maps.google.com/?q=${encodeURIComponent(activeLocation.address)}`, '_blank', 'noopener,noreferrer')}

@@ -24,11 +24,11 @@ export function Welcome() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto mb-10">
           <h2 className="text-2xl font-bold tracking-tight text-gray-900 sm:text-3xl text-balance">
-            Welcome to Nisarg's PG, Where Comfort Meets Convenience
+            Welcome to Nisarg Homes, Where Comfort Meets Convenience
           </h2>
           <p className="mt-4 text-base leading-7 text-gray-600">
             We understand that moving away from home is tough. That's why we've created a space 
-            that feels just like it. Nisarg's PG isn't just a place to stay; it's a place to live, 
+            that feels just like it. Nisarg Homes isn't just a place to stay; it's a place to live, 
             thrive, and make memories.
           </p>
         </div>

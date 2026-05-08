@@ -1,7 +1,7 @@
 import { 
   Wifi, Dumbbell, Coffee, WashingMachine, Gamepad2, ChefHat, 
   ShieldCheck, Car, Bed, Lock, Monitor, Droplet, 
-  Refrigerator, Wind, Flame, Thermometer, Sparkles, Zap, DefaultIcon
+  Refrigerator, Wind, Flame, Thermometer, Sparkles, Zap
 } from 'lucide-react';
 import { useLocation } from '../LocationContext';
 import { ElementType } from 'react';
