@@ -3,7 +3,7 @@ import { ShieldCheck, Users, Sparkles } from 'lucide-react';
 const features = [
   {
     name: 'Safe & Secure',
-    description: '24/7 security, CCTV surveillance, and biometric access ensure complete peace of mind.',
+    description: '24/7 security and round-the-clock CCTV surveillance ensure complete peace of mind.',
     icon: ShieldCheck,
   },
   {

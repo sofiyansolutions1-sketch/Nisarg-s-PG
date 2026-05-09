@@ -43,9 +43,12 @@ export function Rooms() {
                   referrerPolicy="no-referrer"
                   className="w-full h-full object-cover transition-transform duration-500 hover:scale-110"
                 />
-                <div className="absolute top-4 right-4 bg-white/95 backdrop-blur-sm px-4 py-2 rounded-xl text-sm font-bold text-gray-900 shadow-lg border border-gray-100 break-words max-w-[80%] text-right">
+                <button 
+                  onClick={() => setSelectedRoom(room.name)}
+                  className="absolute top-4 right-4 bg-white/95 backdrop-blur-sm px-4 py-2 rounded-xl text-sm font-bold text-gray-900 shadow-lg border border-gray-100 break-words max-w-[80%] text-right cursor-pointer hover:bg-white transition-colors"
+                >
                   {room.price}
-                </div>
+                </button>
               </div>
               
               <div className="p-6 flex-1 flex flex-col">

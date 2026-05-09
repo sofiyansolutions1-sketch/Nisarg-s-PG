@@ -34,7 +34,7 @@ const defaultFacilities = [
   { name: 'Laundry Service', iconName: 'washingMachine', description: 'Washing machines and professional laundry services.' },
   { name: 'Recreation Area', iconName: 'gamepad', description: 'PS5, pool table, and board games for unwinding.' },
   { name: 'Common Kitchen', iconName: 'chefHat', description: 'Accessible 24/7 for your midnight cravings.' },
-  { name: '24/7 Security', iconName: 'shield', description: 'Guards, CCTV, and biometric access control.' },
+  { name: '24/7 Security', iconName: 'shield', description: 'Professional guards and 24/7 CCTV surveillance.' },
   { name: 'Ample Parking', iconName: 'car', description: 'Secure parking space for two and four-wheelers.' },
 ];
 

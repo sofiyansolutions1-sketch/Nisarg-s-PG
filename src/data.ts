@@ -85,7 +85,6 @@ export const locations: Record<string, LocationData> = {
     ],
     rulesAndPolicies: [
       'As per Gujarat Tenant Act, Tenant agreement and police verification is Mandatory.',
-      'Tenant registration charge Rs 1000 which will be half borne by Tenant and half borne by owner.',
       'Smoking, Drinking, and Non-Veg food are strictly not permitted.',
       'Opposite Gender and Friends will not be permitted on premises.',
       'Bring or Prepare your own Food. We do not serve Food and do not charge for the same.'
@@ -139,8 +138,8 @@ export const locations: Record<string, LocationData> = {
         type: 'Double Occupancy',
         price: 'Inquire for Price',
         image: 'https://iili.io/BZzSixI.jpg',
-        description: 'Premium double sharing room with Air Conditioning. AC light bill will be extra as per usage.',
-        amenities: ['Bed & Mattress', 'Air Conditioner', 'Cupboard with Locker', 'Working Table & Chair']
+        description: 'Premium double sharing room with Air Conditioning. Electricity/AC light bill will be extra as per usage.',
+        amenities: ['Bed & Mattress', 'Air Conditioner', 'Cupboard with Locker', 'Working Table & Chair', 'Electricity Extra Charge']
       },
       {
         id: 3,
@@ -148,8 +147,8 @@ export const locations: Record<string, LocationData> = {
         type: 'Triple Occupancy',
         price: 'Inquire for Price',
         image: 'https://iili.io/BZzgLas.jpg',
-        description: 'Spacious triple sharing room with Air Conditioning. AC light bill will be extra as per usage.',
-        amenities: ['Bed & Mattress', 'Air Conditioner', 'Cupboard with Locker', 'Working Table & Chair']
+        description: 'Spacious triple sharing room with Air Conditioning. Electricity/AC light bill will be extra as per usage.',
+        amenities: ['Bed & Mattress', 'Air Conditioner', 'Cupboard with Locker', 'Working Table & Chair', 'Electricity Extra Charge']
       }
     ],
     facilities: [
@@ -170,7 +169,6 @@ export const locations: Record<string, LocationData> = {
     ],
     rulesAndPolicies: [
       'As per Gujarat Tenant Act, Tenant agreement and police verification is Mandatory.',
-      'Tenant registration charge Rs 1000 which will be half borne by Tenant and half borne by owner.',
       'Smoking, Drinking, and Non-Veg food are strictly not permitted.',
       'Opposite Gender and Friends will not be permitted on premises.',
       'Bring or Prepare your own Food. We do not serve Food and do not charge for the same.'
@@ -221,8 +219,8 @@ export const locations: Record<string, LocationData> = {
         type: 'Double Occupancy',
         price: 'Inquire for Price',
         image: 'https://iili.io/BZIq81S.jpg',
-        description: 'Premium double sharing room with Air Conditioning. AC light bill will be extra as per usage.',
-        amenities: ['Bed & Mattress', 'Air Conditioner', 'Cupboard with Locker', 'Working Table & Chair']
+        description: 'Premium double sharing room with Air Conditioning. Electricity/AC light bill will be extra as per usage.',
+        amenities: ['Bed & Mattress', 'Air Conditioner', 'Cupboard with Locker', 'Working Table & Chair', 'Electricity Extra Charge']
       },
       {
         id: 2,
@@ -230,8 +228,8 @@ export const locations: Record<string, LocationData> = {
         type: 'Triple Occupancy',
         price: 'Inquire for Price',
         image: 'https://iili.io/BZIROfs.jpg',
-        description: 'Spacious triple sharing room with Air Conditioning. AC light bill will be extra as per usage.',
-        amenities: ['Bed & Mattress', 'Air Conditioner', 'Cupboard with Locker', 'Working Table & Chair']
+        description: 'Spacious triple sharing room with Air Conditioning. Electricity/AC light bill will be extra as per usage.',
+        amenities: ['Bed & Mattress', 'Air Conditioner', 'Cupboard with Locker', 'Working Table & Chair', 'Electricity Extra Charge']
       },
       {
         id: 3,
@@ -261,7 +259,6 @@ export const locations: Record<string, LocationData> = {
     ],
     rulesAndPolicies: [
       'As per Gujarat Tenant Act, Tenant agreement and police verification is Mandatory.',
-      'Tenant registration charge Rs 1000 which will be half borne by Tenant and half borne by owner.',
       'Smoking, Drinking, and Non-Veg food are strictly not permitted.',
       'Opposite Gender and Friends will not be permitted on premises.',
       'Bring or Prepare your own Food. We do not serve Food and do not charge for the same.'
@@ -330,8 +327,8 @@ export const locations: Record<string, LocationData> = {
         type: 'Double Occupancy',
         price: 'Inquire for Price',
         image: 'https://iili.io/BZIq81S.jpg',
-        description: 'Premium double sharing room with Air Conditioning. AC light bill will be extra as per usage.',
-        amenities: ['Bed & Mattress', 'Air Conditioner', 'Cupboard with Locker', 'Working Table & Chair']
+        description: 'Premium double sharing room with Air Conditioning. Electricity/AC light bill will be extra as per usage.',
+        amenities: ['Bed & Mattress', 'Air Conditioner', 'Cupboard with Locker', 'Working Table & Chair', 'Electricity Extra Charge']
       },
       {
         id: 4,
@@ -339,8 +336,8 @@ export const locations: Record<string, LocationData> = {
         type: 'Triple Occupancy',
         price: 'Inquire for Price',
         image: 'https://iili.io/BZIROfs.jpg',
-        description: 'Spacious triple sharing room with Air Conditioning. AC light bill will be extra as per usage.',
-        amenities: ['Bed & Mattress', 'Air Conditioner', 'Cupboard with Locker', 'Working Table & Chair']
+        description: 'Spacious triple sharing room with Air Conditioning. Electricity/AC light bill will be extra as per usage.',
+        amenities: ['Bed & Mattress', 'Air Conditioner', 'Cupboard with Locker', 'Working Table & Chair', 'Electricity Extra Charge']
       }
     ],
     facilities: [
@@ -360,7 +357,6 @@ export const locations: Record<string, LocationData> = {
     ],
     rulesAndPolicies: [
       'As per Gujarat Tenant Act, Tenant agreement and police verification is Mandatory.',
-      'Tenant registration charge Rs 1000 which will be half borne by Tenant and half borne by owner.',
       'Smoking, Drinking, and Non-Veg food are strictly not permitted.',
       'Opposite Gender and Friends will not be permitted on premises.',
       'Bring or Prepare your own Food. We do not serve Food and do not charge for the same.'
